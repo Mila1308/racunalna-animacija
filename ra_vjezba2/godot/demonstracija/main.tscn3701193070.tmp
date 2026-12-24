@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://b5d34c4k3i143"]
-
-[ext_resource type="Script" uid="uid://c6w8hndgv1f3u" path="res://demo_cestice.gd" id="1"]
-
-[node name="Main" type="Node3D" unique_id=1972061838]
-script = ExtResource("1")
