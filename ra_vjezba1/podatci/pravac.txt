@@ -1,0 +1,8 @@
+# Ravan test: prve i druge derivacije su paralelne.
+# Razmaci nisu jednaki, pa druga derivacija ne mora biti nula.
+0 0 0
+0 0 1
+0 0 3
+0 0 6
+0 0 10
+0 0 15

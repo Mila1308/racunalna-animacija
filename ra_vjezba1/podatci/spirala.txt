@@ -1,0 +1,14 @@
+# kontrolne tocke iz vj1a.pdf, poglavlje 1.7.
+# svaki redak: x y z. 12 tocaka -> 9 kubnih segmenata.
+0 0 0
+0 10 5
+10 10 10
+10 0 15
+0 0 20
+0 10 25
+10 10 30
+10 0 35
+0 0 40
+0 10 45
+10 10 50
+10 0 55
